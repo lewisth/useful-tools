@@ -416,3 +416,6 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+tools/.DS_Store
+tools/.tools/pandoc/pandoc-3.8.2-windows-x86_64.zip
+.DS_Store
